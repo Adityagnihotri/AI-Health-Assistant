@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Model files (optional)
+*.pkl
+
+# Android
+.gradle/
+.idea/
+*.iml
+build/
+app/build/
+local.properties
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
